@@ -1,0 +1,67 @@
+body {
+    background-color: #000000;
+    font-family: arial, sans-serif ;
+}
+
+h1 { 
+
+    color: #da1616; /* cor do texto*/
+    text-align: center; /* centralize o titulo*/
+    text-shadow: 0px 0px 15px #00ffcc /*efeito*/
+}
+
+p { 
+    color: #e2e8f0 ; /*cor do texto*/
+    font-size: 25px; /*tamanho da fonte*/ 
+    text-align: justify; /* alinha o texto */
+    width: 60%; /*largura do paragrafo */
+    margin: 20px auto; 
+
+}
+
+a{ 
+
+    text-align: center;
+    color: #c22222;
+    display: block; 
+    margin: 20px auto;
+
+
+}s
+
+img{ 
+
+    height: auto;
+    width: 20%;
+    max-width: 400px;
+    display: block;
+    margin: 20px auto;
+
+    }
+    .menu {
+     list-style: none; /* tira as bolinhas */
+     display: flex;    /* deixa lado a lado */
+     justify-content: center; /* centraliza */
+     background-color: #ffffff; /* fundo */
+     padding: 10px;
+    }
+    .menu li {
+        margin: 0 15px;
+        color: rgb(201, 32, 32);
+        font-size: 20px;
+    }
+    .menu a{
+        color: rgb(206, 30, 30);
+    }
+   ul {
+
+list-style-type: circle
+
+   }
+
+
+li { 
+
+   color: rgb(209, 36, 36); 
+
+    }
